@@ -7,6 +7,7 @@
       ./caddy.nix
       ./dex.nix
       ./immich.nix
+      ./navidrome.nix
       ./outline.nix
       ./samba.nix
     ];
