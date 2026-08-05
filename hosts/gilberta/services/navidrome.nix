@@ -9,6 +9,7 @@
       MusicFolder = "/data/shared/music";
 
       EnableInsightsCollector = false;
+      Agents = "lastfm,listenbrainz";
     };
   };
 
