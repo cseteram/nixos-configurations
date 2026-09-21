@@ -132,6 +132,7 @@
     brews = [ ];
     casks = [
       "discord"
+      "obs"
       "sony-ps-remote-play"
       "tailscale-app"
       "windows-app"
