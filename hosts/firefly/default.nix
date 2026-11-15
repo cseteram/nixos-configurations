@@ -135,6 +135,7 @@
       "obs"
       "sony-ps-remote-play"
       "tailscale-app"
+      "unity-hub"
       "windows-app"
     ];
     masApps = {
