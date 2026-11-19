@@ -72,6 +72,8 @@
         "Thumbs.db"
         "Desktop.ini"
       ];
+
+      lfs.enable = true;
     };
 
     nh = {
