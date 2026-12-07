@@ -9,7 +9,7 @@
     git = {
       enable = true;
     };
-    
+
     nh = {
       enable = true;
       flake = "/home/cseteram/nixos-config";
@@ -23,10 +23,14 @@
 
     neovim = {
       enable = true;
+
       defaultEditor = true;
       viAlias = true;
       vimAlias = true;
       vimdiffAlias = true;
+
+      withRuby = false;
+      withPython3 = false;
 
       plugins = with pkgs.vimPlugins; [
         editorconfig-vim
